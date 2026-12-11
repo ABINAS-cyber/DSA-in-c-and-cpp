@@ -41,6 +41,12 @@ int split_array(vector<int> a,int k){
 }
 
 
+// 5
+// 25 46 28 49 24
+// 4
+// 71
+
+
 int main() {
     int n, m;
 
