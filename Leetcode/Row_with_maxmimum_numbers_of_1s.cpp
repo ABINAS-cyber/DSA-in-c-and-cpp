@@ -3,9 +3,21 @@ using namespace std;
 
 
 // brute - force approach
-// int Rowwithmaximumnumbersof1s(){
-
-// }
+int Rowwithmaximumnumbersof1s(vector<vector<int>>mat,int m,int n){
+    int cnt_max = -1 , ind = -1;
+    for(int i = 0 ; i<n-1;i++){
+        int cnt_ones = 0;
+        for (int j = 0; j < m-1; j++)
+        {
+            cnt_ones += mat[i][j];
+        }
+        if(cnt_ones > cnt_max){
+            cnt_max = cnt_ones;
+            ind = i;
+        }
+    }
+    return ind;
+}
 
 
 // optimal solution
@@ -58,6 +70,6 @@ int main(){
         }
         
     }
-    cout<<rowwithmaximumnumbersof1s(arr,n,m);
+    cout<<Rowwithmaximumnumbersof1s(arr,n,m);
     return 0;
 }
