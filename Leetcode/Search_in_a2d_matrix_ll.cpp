@@ -87,7 +87,7 @@ int main() {
     cout << "Enter target element: ";
     cin >> target;
 
-    vector<int> ans = searchin2dll(mat, target);
+    vector<int> ans = Searchin2dll(mat, target);
 
     if(ans[0] != -1) {
         cout << "Element found at row = "
