@@ -63,7 +63,7 @@ vector<int> Majority_Element_2(vector<int> arr){
             el1 = arr[i];
         }
         else if(cnt2 == 0 && arr[i] != el1){
-            cnt2 = 0;
+            cnt2 = 1;
             el2 = arr[i];
         }
         else if(arr[i] == el1) cnt1++;
